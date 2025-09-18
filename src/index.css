@@ -1,0 +1,19 @@
+.navbar-custom {
+  background-color: #f5f1e9; /* soft ivory */
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #2e2e2e !important; /* dark neutral */
+}
+
+.navbar-custom .btn {
+  background-color: #d4af37;   /* gold buttons */
+  color: white;
+  border: none;
+}
+
+.navbar-custom .btn:hover {
+  background-color: #b9962f;
+}
+
